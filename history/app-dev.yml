@@ -1,7 +1,7 @@
 url: https://app-dev.centro.network
-status: up
-code: 200
-responseTime: 607
-lastUpdated: 2026-12-16T23:00:35.454Z
+status: down
+code: 502
+responseTime: 476
+lastUpdated: 2026-12-17T16:45:32.041Z
 startTime: 2024-08-21T08:14:34.205Z
 generator: Upptime <https://github.com/upptime/upptime>
